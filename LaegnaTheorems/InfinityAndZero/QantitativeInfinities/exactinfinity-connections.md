@@ -18,3 +18,17 @@ descriptions, geometric reference, and illustrated exposition:
   is the matching website-hosted PDF.
 
 Related theorem: [View Point Infinity](viewpointinfinity.md).
+
+## A quick guide before the sources
+
+The page's central picture is a circle whose curvature changes as its size
+changes. At an imagined boundary, the circle looks locally like a straight
+line; beyond that boundary, the author describes a different regime of
+number-space. Think of this as a geometric metaphor for how a scale can
+approach and pass a limit, rather than as an ordinary measurement of an
+infinite quantity.
+
+The linked projective material gives the circle-and-angle vocabulary, while
+the infinity essays explain the author's wider model. "Exact infinity" here
+is a term in that proposed framework, not a standard value in the real
+number system or a result established by conventional geometry.

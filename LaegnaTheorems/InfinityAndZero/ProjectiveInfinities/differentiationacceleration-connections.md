@@ -20,3 +20,18 @@ infinity sources and their worked representations:
   definitions.
 
 Related theorem: [Limits of Infinite Functions](../FunctionInfinities/infinitefunctions.md).
+
+## A quick guide before the sources
+
+In ordinary calculus, a derivative describes how quickly a graph changes as
+its input changes. At a sharp corner, or where a curve becomes vertical, that
+rate may not be a single finite number. This page explores whether extra
+coordinates and symmetry can describe such awkward cases more fully; the
+projective examples and discrete tables are the author's illustrations of
+that idea.
+
+The useful question to carry into the links is: what information is lost when
+we insist on describing a complicated curve with one ordinary slope? The
+proposed `Z`/`Y` framework is not part of the standard definition of a
+derivative, and its examples should be read as a separate model rather than
+as established calculus results.

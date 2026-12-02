@@ -20,3 +20,16 @@ and the relationship between individual choices and longer causal processes:
 
 Related theorem pages: [Attention](../Attention/index.md) and
 [Karma](../Karma/index.md).
+
+## A quick guide before the sources
+
+Intention is a direction chosen before every detail is known. You might
+decide to learn a skill without knowing all the steps or obstacles; the aim
+helps you choose what to try, and what happens next can refine the aim.
+Attention helps you notice the situation, while the theorem's related idea
+of karma focuses on the consequences of action over time.
+
+The linked essays place this everyday pattern in a larger spiritual and
+evolutionary interpretation. A good intention can guide choices, but it
+doesn't guarantee a good result; the pages treat intention as a starting
+orientation, not a substitute for learning, judgment, or responsibility.

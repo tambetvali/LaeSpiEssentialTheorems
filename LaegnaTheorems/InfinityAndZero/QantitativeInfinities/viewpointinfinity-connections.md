@@ -51,3 +51,18 @@ descriptions:
   coordinate examples.
 
 Related theorem: [Exact Infinity](exactinfinity.md).
+
+## A quick guide before the sources
+
+There are two ideas to keep separate: the symbol we write and the value a
+number denotes. In standard decimal arithmetic, `0.999...` equals `1`; a
+different digit alphabet or coordinate system can be useful for exploring
+other representations, but it does not change that established equality by
+itself. The data links show how the author's system records values, including
+separate zero and infinity labels.
+
+The theorem also proposes carrying a named value through division by zero.
+That is not valid in standard arithmetic: `1 * 0` is zero, and division by
+zero is undefined. Read that example as a proposal about the author's
+extended representation, not as an ordinary arithmetic rule. The sources
+help explain the intended model and its notation.

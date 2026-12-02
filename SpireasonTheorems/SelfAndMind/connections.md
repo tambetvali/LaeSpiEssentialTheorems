@@ -20,3 +20,16 @@ consequence, outer cause, and mind/world models:
 Related theorem pages: [Attention](../Attention/index.md),
 [Emptiness of Senses](../EmptinessOfSenses/index.md), and
 [Karma](../Karma/index.md).
+
+## A quick guide before the sources
+
+The theorem uses "self" for the inward side of experience—your body, needs,
+and the consequences you feel—and "mind" for the wider context of causes and
+conditions that shape you. A simple way to explore the distinction is to ask
+two questions: "What am I experiencing from within?" and "What people,
+events, and circumstances helped bring this about?"
+
+The linked essays broaden this into a model of personal worldviews and
+cause-and-effect. Treat the two terms as a reflective lens, not as a strict
+scientific division between body and mind or a claim that either can be
+understood in isolation.

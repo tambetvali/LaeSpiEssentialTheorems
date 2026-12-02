@@ -22,3 +22,17 @@ truth, and paradox:
 
 Related theorem pages: [Zen](../Zen/index.md) and
 [Emptiness of Senses](../EmptinessOfSenses/index.md).
+
+## A quick guide before the sources
+
+The page's everyday idea is that one situation can look different when you
+change perspective or widen the context. Two descriptions may seem to
+conflict because each leaves out something the other includes. The linked
+material connects this kind of polarity with Ponegation and with paradoxes
+in logic and computation.
+
+Treat Tao here as an interpretive way to stay curious about competing
+perspectives, not as a formal solution to every contradiction. In
+particular, Turing's halting result is a precise theorem in computability;
+the Tao connection is the author's philosophical analogy, not a standard
+mathematical resolution of that result.

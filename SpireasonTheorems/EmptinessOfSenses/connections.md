@@ -23,3 +23,16 @@ of perception, world-models, and material/spiritual viewpoints:
 Related theorem pages: [Attention](../Attention/index.md),
 [Self and Mind](../SelfAndMind/index.md), and
 [Tao](../Tao/index.md).
+
+## A quick guide before the sources
+
+Perception is not a photograph delivered untouched from the outside world.
+Your brain combines signals, prior experience, and expectations into a
+workable picture—much as it fills in a blind spot or lets you recognize an
+object from an incomplete view. That picture can be useful without being a
+perfect copy of everything that exists.
+
+The linked material applies this distinction to symbolic, personal, and
+spiritual models of reality. The modest takeaway is that experience gives
+you evidence through a model, not an effortless guarantee that every mental
+representation is literally present in the world exactly as it appears.

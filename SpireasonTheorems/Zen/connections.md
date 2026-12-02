@@ -22,3 +22,16 @@ reality, and present action:
 Related theorem pages: [Tao](../Tao/index.md),
 [Intention](../Intention/index.md), and
 [Attention](../Attention/index.md).
+
+## A quick guide before the sources
+
+The theorem describes a goal system that can respond to what is actually
+happening instead of clinging to a plan based only on hope or fear. In
+practice, that can mean adjusting your next step when new evidence arrives,
+letting go of what is no longer possible, and making room for a worthwhile
+opportunity when it appears.
+
+This is not the same as having no goals: the emphasis is on keeping your
+approach responsive to reality. The linked writing connects that attitude to
+intention, attention, and the author's infinity metaphors; it is a
+philosophical practice, not a mathematical theorem about predicting events.

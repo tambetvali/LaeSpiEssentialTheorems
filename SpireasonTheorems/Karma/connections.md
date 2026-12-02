@@ -21,3 +21,16 @@ descriptions of imperfection, causality, ethics, and evolution:
 Related theorem pages: [Intention](../Intention/index.md),
 [Ponegation](../../LaegnaTheorems/Ponegation/index.md), and
 [Self and Mind](../SelfAndMind/index.md).
+
+## A quick guide before the sources
+
+Read "karma" here as a broad account of actions having consequences, sometimes
+through indirect chains or repeated cycles rather than an immediate,
+one-to-one reward or punishment. The source essay links this to imperfection:
+people and societies learn over time, so consequences and correction may
+take a while to become visible.
+
+This is the author's ethical and spiritual interpretation, not a physical
+law or a guarantee that good actions are always rewarded and harmful actions
+always punished. The source is most useful as a prompt to consider how
+choices affect other people, future choices, and the systems we belong to.

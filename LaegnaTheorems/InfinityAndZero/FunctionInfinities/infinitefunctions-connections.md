@@ -20,3 +20,16 @@ connected scaling examples, octave descriptions, and data:
   provide the octave and number records.
 
 Related theorem: [Octave Symmetries](../OctaveSymmetry/octaveangles.md).
+
+## A quick guide before the sources
+
+Start with a familiar contrast: if a length doubles, its square-area becomes
+four times as large; if the length is halved, the area is one quarter. The
+page uses this kind of change in scale to ask how a function's shape and
+number representation behave when the scale itself changes. The linked
+examples and data are useful as worked illustrations of that question.
+
+The author's `R`/`T` and octave language is an additional interpretive
+framework, not standard terminology for limits or function growth. Read the
+examples as proposals about how to represent relationships across scales,
+not as replacements for the ordinary definitions of a limit or infinity.

@@ -22,3 +22,16 @@ data sources:
 
 For related discussions, see [Function infinities](../FunctionInfinities/infinitefunctions.md)
 and [View Point Infinity](../QantitativeInfinities/viewpointinfinity.md).
+
+## A quick guide before the sources
+
+Imagine keeping the same sequence of marks while changing the ruler used to
+read it. This page proposes that changing an octave or scale can alter how
+digits are interpreted while preserving their order or pattern. The code and
+tables linked above give the author's concrete ways of recording those
+changes; the musical "octave" is an analogy for a level of scale.
+
+This is a framework-specific reading of number encodings, not a standard
+property of positional notation. It is helpful to follow which parts of an
+example are the digit sequence and which parts are the scale or coordinate
+labels that have changed.

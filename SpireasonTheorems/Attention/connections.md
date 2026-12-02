@@ -22,3 +22,16 @@ Laegna structures used to describe attention as a reasoning resource:
 Related theorem pages: [Intention](../Intention/index.md),
 [Self and Mind](../SelfAndMind/index.md), and
 [Ponegation](../../LaegnaTheorems/Ponegation/index.md).
+
+## A quick guide before the sources
+
+Think of attention as the limited spotlight that determines which parts of
+experience get worked on right now. It can be directed deliberately, as when
+you study, or run quietly in the background as you move through familiar
+tasks. Repeated attention can build skills and habits, so the things you
+notice and practice can shape what later feels automatic.
+
+This makes attention a useful starting point for the theorem's account of
+awareness and consciousness. The linked essays and data connect that idea to
+the author's wider mind-model; they are interpretive companions, not a
+scientific measurement of attention or a complete theory of neuroscience.
