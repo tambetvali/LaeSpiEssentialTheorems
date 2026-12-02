@@ -17,6 +17,9 @@ The ideas here connect mathematics with physical theory, natural sciences, and e
 
 ## 📂 Contents
 
+For a guided route through this folder's themes and related LaeGOS/Laegna
+physics sources, see the [Physical World connections map](./connections.md).
+
 | File | Description |
 |------|-------------|
 | [`index.md`](./index.md) | Introduction to physical infinities: how Laegna math frames the infinite as physically active and structured, not just a mathematical abstraction. |

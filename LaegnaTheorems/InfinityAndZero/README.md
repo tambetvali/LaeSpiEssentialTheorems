@@ -26,6 +26,9 @@ This repository presents a layered, symbolic, and octave-based theory of infinit
 
 ## Structure of the Repository
 
+For a plain-language route across its four theorem folders and source
+collections, see the [Infinity and Zero connections map](./connections.md).
+
 - **Initial Introduction**: Explores how infinity relates to ethics, spirituality, and universal structure.
 - **Popular Introduction**: Makes the theory accessible to general readers through intuitive metaphors.
 - **Intellectual Introduction**: Deepens the ideas for curious minds, showing how infinity behaves locally and globally.

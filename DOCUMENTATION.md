@@ -4,6 +4,24 @@ These companion documents connect the repository's theorem pages to related
 Laegna and Spireason explanations, working examples, images, and data. The
 original theorem documents remain unchanged.
 
+## Folder-level maps
+
+- [Repository-wide connections](connections.md) — a guided route across the
+  theorem families and source collections.
+- [Laegna theorem-family connections](LaegnaTheorems/connections.md) —
+  connects Infinity and Zero, Ponegation, and Physical World.
+- [Infinity and Zero connections](LaegnaTheorems/InfinityAndZero/connections.md)
+  — connects its four theorem subfolders.
+- [Physical World connections](LaegnaTheorems/PhysicalWorld/connections.md)
+  — connects this folder's themes to LaeGOS, LaegnaPhysics, and
+  scale-association sources.
+- [Spireason theorem-family connections](SpireasonTheorems/connections.md)
+  — connects perception, attention, intention, consequence, and perspective.
+- [Mathematecs connections](Mathematecs/connections.md) — connects the
+  mathematical-space notes to logic, reaction, and theorem material.
+- [Programming connections](ProgrammingNonTheorems/connections.md) — links
+  Object Logic to implementation-oriented resources.
+
 ## Infinity, zero, and mathematical structure
 
 - [Exact Infinity — connections](LaegnaTheorems/InfinityAndZero/QantitativeInfinities/exactinfinity-connections.md)

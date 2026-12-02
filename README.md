@@ -19,6 +19,9 @@ This theory bridges intuitive logic with deep mathematical structure, offering a
 
 ## 📁 Repository Structure
 
+For a guided route between theorem families and their source collections,
+start with the [repository connections map](./connections.md).
+
 - [`Theorems of Laegna`](./LaegnaTheorems): Core axioms and physical interpretations
   - [`Theorems of Physical World`](./LaegnaTheorems/PhysicalWorld): A multi-chapter exploration of Laegna physics, including Earth perception, quantum layering, and relativity as octave geometry
 - [`Theorems of SpiReason`](./SpireasonTheorems): Symbolic and philosophical extensions

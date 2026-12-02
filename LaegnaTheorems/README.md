@@ -20,6 +20,9 @@ Each theorem reveals how infinity is not a distant abstraction, but a **quantita
 
 ## 📁 Contents
 
+For a guided route across the theorem folders and their source material, see
+the [Laegna theorem-family connections map](./connections.md).
+
 Each file in this folder represents a distinct theorem or conceptual framework:
 
 - `InfinitiesAndDiscreteNumbers.md`  

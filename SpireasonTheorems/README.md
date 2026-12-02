@@ -37,6 +37,9 @@ This folder offers a symbolic toolkit for exploring these questions—not throug
 
 ## 📁 Contents
 
+For a guided reading path between these themes and their wider source
+material, see the [Spireason connections map](./connections.md).
+
 Each subfolder contains symbolic reflections and structured theorems:
 
 - [`Attention`](./Attention)  
