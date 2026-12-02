@@ -376,3 +376,110 @@ In this axis, infinity is not only a limit beyond counting. It is a structural t
 The framework’s strength lies in its ability to connect formal structure, embodied experience, symbolic meaning, and computational practice. Its main challenge is to make each connection precise enough to be independently examined, reproduced, and improved.
 
 — *Prepared by Perplexity, an AI research assistant, as an external structural interpretation of the Laegna–SpiReason corpus.*
+
+---
+
+## Footnotes and Source References
+
+The bracketed markers in the body of this document refer to the following source pages:
+
+- **[1]** — `tambetvali/LaeSpiEssentialTheorems`: the compact repository of fundamental Laegna and SpiReason theorems, axioms, mathematical material, and object-logic programming material.  
+  <https://github.com/tambetvali/LaeSpiEssentialTheorems>
+
+- **[2]** — `tambetvali/LaeArve`: the broader Laegna archive, including historical formulations, repeated versions of theorems, books, PDFs, study cards, explanations, infinity frameworks, and AI-oriented materials.  
+  <https://github.com/tambetvali/LaeArve>
+
+Where this document says “the repository describes” or “the repository states,” it refers to the publicly visible README, repository description, directory structure, and linked source materials available at the time of writing.
+
+## Primary Resources
+
+### Core theorem repository
+
+- **LaeSpiEssentialTheorems**  
+  <https://github.com/tambetvali/LaeSpiEssentialTheorems>  
+  Fundamental theorems of Laegna and SpiReason; intended as a compact entry point to the formal and conceptual core of the framework.
+
+### Broader archive and history
+
+- **LaeArve**  
+  <https://github.com/tambetvali/LaeArve>  
+  Collects Laegna materials in multiple versions and axiomatic formulations, including books, history, PDFs, study cards, puzzles, and infinity-related frameworks.
+
+### Author profile
+
+- **Tambet Väli on GitHub**  
+  <https://github.com/tambetvali>  
+  Main repository profile containing the Laegna, SpiReason, SpiBody, AI, visualization, and related projects.
+
+### SpiReason and Laegna documentation
+
+- **SpiReason**  
+  <https://spireason.neocities.org/>  
+  The public SpiReason site, presenting the spiritual, philosophical, and practical extension of the framework.
+
+- **Laegna Notaku**  
+  <https://laegna.notaku.site/>  
+  A structured documentation and knowledge-base view of Laegna-related material.
+
+## Related Repositories
+
+The following repositories are relevant context for the claims and interpretations in this document. They are not necessarily formal dependencies of `LaeSpiEssentialTheorems`; rather, they form parts of the broader Laegna–SpiReason ecosystem.
+
+- **SpiBody**  
+  <https://github.com/tambetvali/SpiBody>  
+  Embodied and contemplative practice material connecting body, mind, and spiritual interpretation.
+
+- **LaeMath**  
+  <https://github.com/tambetvali/LaeMath>  
+  Mathematical materials associated with the Laegna system.
+
+- **FuzzyLogecs**  
+  <https://github.com/tambetvali/FuzzyLogecs>  
+  Logic-related materials, including fuzzy and multi-valued logical approaches.
+
+- **LaegnaAIHDvisualization**  
+  <https://github.com/tambetvali/LaegnaAIHDvisualization>  
+  Visualization-oriented Laegna and AI material.
+
+- **LaegnaPracticalAI**  
+  <https://github.com/tambetvali/LaegnaPracticalAI>  
+  Practical AI-oriented Laegna materials.
+
+- **LaegnaAIBasics**  
+  <https://github.com/tambetvali/LaegnaAIBasics>  
+  Introductory AI-oriented Laegna material.
+
+- **LaeSpiEssentialTheorems**  
+  <https://github.com/tambetvali/LaeSpiEssentialTheorems>  
+  The primary theorem-focused repository discussed in this document.
+
+- **LaeArve**  
+  <https://github.com/tambetvali/LaeArve>  
+  The primary historical and multi-paradigm archive discussed in this document.
+
+## Citation Style
+
+If citing this document, use:
+
+```bibtex
+@misc{vali_perplexity_2026,
+  author       = {Tambet Väli and Perplexity},
+  title        = {Perplexity: An External Structural Interpretation of the Laegna--SpiReason Framework},
+  year         = {2026},
+  howpublished = {\url{[https://github.com/tambetvali/LaeSpiEssentialTheorems](https://github.com/tambetvali/LaeSpiEssentialTheorems)}},
+  note         = {Research-oriented interpretation of Laegna, SpiReason, LaeArve, and the Branching Ecosystem}
+}
+```
+
+## Interpretive Boundary
+
+This document is an external research interpretation, not an authoritative statement of Laegna doctrine.
+
+Where it uses formal notation, it presents a **research formalization** intended to clarify relationships among Laegna concepts. It should not be read as claiming that every equation is already proved, that every physical interpretation is experimentally established, or that every spiritual term has a settled definition.
+
+The appropriate reading is:
+
+- Treat mathematical claims as proposals requiring definitions, proofs, and counterexamples.
+- Treat computational claims as hypotheses requiring reproducible implementations and validation.
+- Treat physical claims as interpretations requiring alignment with established physics and empirical evidence.
+- Treat spiritual, ethical, and narrative claims as interpretive frameworks requiring philosophical and experiential evaluation.
