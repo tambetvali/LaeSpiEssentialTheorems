@@ -1,5 +1,10 @@
 # Limits of Infinite Functions
 
+![Limits of Infinite Functions](../Gfx/infinitefunctions.jpg)
+<br>
+
+---
+
 First, we decide the scale: X and Y, the axes, contain Finite Space between coordinate values -1 and 1 of both, center at Zero; infinite values run into number 2, cross the imaginary coordinate uniting limit value of such 2 with limit value of minus 2, and continue straight to -1: notice the imaginary point is located at Zero, but it's so much smoother that in higher frequency, it's in separate dimension. -2 is then still smaller than 2: the numeric relations do not break and you have to handle the very complex way, how the numeric axe becomes to be backwards. The first place where you need this: to contain infinities, you actually have digits *before* the first digit of plain infinite number, of exact value of infinity digits, so you also reflect outwards the matter: why 0.(9) is one, and not just a little smaller than one.
 
 There is a multiplication factor: in my math I often use divisions, which can make numbers only smaller, using the pre-accelerate value of them, and multiplications, which use only the post-accelerate values. Then, multiplying 1\*1\*1... with infinite number of ones: as the positive property of one, in relation to multiplication, is effected, the acceleration to 2 takes just as many steps, and is as impossible, as acceleration from 0 to 1 by multiplication. By these limit values in impossible-to-meet points, 0 1 and 2 become a symmetry in regards to infinity and zero. Exact symmetry to infinity is reached at 2, but it's one octave down - another dimension, a parallel dimension of infinities.

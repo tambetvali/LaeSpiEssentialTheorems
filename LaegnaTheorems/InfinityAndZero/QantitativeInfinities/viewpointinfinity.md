@@ -1,5 +1,10 @@
 # View Point Infinity
 
+![View Point Infinity](../Gfx/viewpointinfinity.png)
+<br>
+
+---
+
 Matrix or Perspective, which creates the symmetries of space for our vision - whether it's parallel, perspective, etc. - would contain sub-zero and infinite zoom levels, planes or spaces as impossible. The way points relate, is impossible.
 
 If we write number 0.(9), with ever-repeating 9 in decimal system, it becomes to mean one, so digits after comma slightly affect digits before comma. But if in the same number system, we locally imagine number 10 as digit, such as A from hexademical number system (of base-16) - still remaining in decimal system, this could easily become impossible.

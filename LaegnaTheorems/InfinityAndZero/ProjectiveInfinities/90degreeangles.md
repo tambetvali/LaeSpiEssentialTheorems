@@ -1,5 +1,10 @@
 # 90 degree angles
 
+![90 degree angles](../Gfx/90degreeangles.jpg)
+<br>
+
+---
+
 In normal functions, you cannot take 90 degree angles.
 
 Using Z and Y numbers, one can draw many relations about angles of 90 degree and above in functions, which are still having form of y = f(x), with x and y being linear or non-linear, but one can *linearize* them. For example, using rules to project functions, in "FunctionInfinities", one can create exponential space and see: each geometric symmetry exists.

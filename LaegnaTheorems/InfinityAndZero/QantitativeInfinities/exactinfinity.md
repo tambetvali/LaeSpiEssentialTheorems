@@ -1,5 +1,10 @@
 # Exact Infinity
 
+![Exact Infinity](../Gfx/exactinfinity.jpg)
+<br>
+
+---
+
 My infinity is not qualitative - meaning it does not end; it is the exact number at where the uncountability would reach it's peak.
 
 This is "Temporal Infinity", not a "Spatial Infinity", in sense it's about the Value, not about it's Position: so it's the T theorem of Infinity.

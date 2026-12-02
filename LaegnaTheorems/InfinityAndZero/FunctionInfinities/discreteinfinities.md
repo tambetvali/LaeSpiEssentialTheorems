@@ -1,5 +1,10 @@
 # Infinities and Discrete Numbers
 
+![Infinities and Discrete Numbers](../Gfx/discreteinfinities.jpg)
+<br>
+
+---
+
 Partial Infinity: partial infinity is such finite number, which creates relations with other finite numbers such that if they are repeated in infinite fractal, those symmetries make sense in infinite space: their local relations will be kept intact. This is the harmonic of two frequencies.
 
 Discrete numbers can map infinite spaces into local space in a way that their relations are linear under different transformations. When repeated infinitely, they appear in infinite space.

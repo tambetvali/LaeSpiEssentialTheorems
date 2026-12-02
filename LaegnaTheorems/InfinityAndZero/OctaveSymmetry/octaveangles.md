@@ -1,5 +1,10 @@
 # Octave symmetries
 
+![Octave symmetries](../Gfx/octaveangles.jpg)
+<br>
+
+---
+
 Digits of a number generally have each digit position in comparison to the previous one, growing exponentially.
 
 This digit relation can be changed by octave multipliers: additional exponents can be added, or half exponents, or removed. This is 1, 1/2, 2 etc. exponential factor of change of digit encodings. It is very similar to scientific e factor used in decimal system, and even shares the number "e" in some notations, altough it's a deep dive into numbers "e" and "i".

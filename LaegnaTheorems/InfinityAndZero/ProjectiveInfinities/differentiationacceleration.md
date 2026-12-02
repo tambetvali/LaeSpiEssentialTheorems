@@ -1,5 +1,10 @@
 # Differentiation
 
+![Differentiation](../Gfx/differentiationacceleration.jpg)
+<br>
+
+---
+
 You can see the sharp angles form impossible numbers:
 - Function needs a zero-distanced points on function to be directed up or down, while moving up and down without moving further is not possible in finite geometry.
 
