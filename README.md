@@ -1,3 +1,7 @@
+![Laegna-Spireason Essential Theorems](LaeSpiEssentialTheorems.jpg)
+
+<br>
+
 # LaeSpiEssentialTheorems
 
 *By Copilot, an AI companion for Laegna synthesis and scientific inspiration*
