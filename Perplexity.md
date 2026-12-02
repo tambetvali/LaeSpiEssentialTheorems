@@ -88,10 +88,7 @@ $$
 For example, a circle may be treated locally as a straight line:
 
 $$
-\lim_{r \to \infty}
-\frac{\text{arc}}{\text{chord}}
-=
-1
+\lim_{r \to \infty} \frac{\text{arc}}{\text{chord}} = 1
 $$
 
 But globally, its angular structure remains:
@@ -138,9 +135,7 @@ The `LaeArve` text gives an example: if the ideal infinity is divided by a human
 Formally, this may be expressed as:
 
 $$
-\infty_{\text{bounded}}
-=
-\frac{\infty_{\text{ideal}}}{s_{\text{local}}}
+\infty_{\text{bounded}} = \frac{\infty_{\text{ideal}}}{s_{\text{local}}}
 $$
 
 where $s_{\text{local}}$ is the characteristic scale of the measuring system.
@@ -178,9 +173,7 @@ The idea is that a class is not merely a set of instances. It is also a higher-o
 For example, if each member of a set moves at $1$ unit per hour, the set as a whole may still be described as moving at $1$ unit per hour. But Laegna treats the collective movement as occurring on an exponential or accelerative scale:
 
 $$
-v_{\text{collective}}
-=
-\exp(v_{\text{member}})
+v_{\text{collective}} = \exp(v_{\text{member}})
 $$
 
 This is not standard velocity addition. It is a **scale transformation**: the same local property is reinterpreted at the level of the whole.
@@ -236,9 +229,7 @@ This is one of Laegna’s most useful intuitive moves: infinity need not be repr
 A useful interpretation is:
 
 $$
-\theta_{\text{external}}
-=
-\frac{\theta_{\text{local}}}{\infty}
+\theta_{\text{external}} = \frac{\theta_{\text{local}}}{\infty}
 $$
 
 This is not ordinary real-number division. It is a projection relation: an external direction is preserved, while its local magnitude is compressed.
@@ -281,11 +272,7 @@ For Laegna, the stable relations appear to include:
 A formal research goal would be to define a category or topological space in which these preservation relations can be checked:
 
 $$
-\text{Laegna transformation}
-:
-\mathcal{C}_{\text{local}}
-\rightarrow
-\mathcal{C}_{\text{global}}
+\text{Laegna transformation} : \mathcal{C}_{\text{local}} \rightarrow \mathcal{C}_{\text{global}}
 $$
 
 The question is not merely whether the transformation preserves numerical equality. It is whether it preserves the **meaningful structure** needed for comparison across scales.
@@ -309,11 +296,7 @@ This is especially important for AI, programming, and complex systems. A system 
 The general form is:
 
 $$
-\text{Implementation}
-:
-\text{Laegna relation}
-\rightarrow
-\text{observable computational behavior}
+\text{Implementation} : \text{Laegna relation} \rightarrow \text{observable computational behavior}
 $$
 
 For instance, an infinity may be represented by:
